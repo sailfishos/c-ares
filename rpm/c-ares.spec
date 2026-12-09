@@ -2,11 +2,12 @@
 
 Summary: A library that performs asynchronous DNS operations
 Name: c-ares
-Version: 1.34.8
+Version: 1.34.9
 Release: 1
 License: MIT
 URL: https://github.com/sailfishos/c-ares
 Source0: %{name}-%{version}.tar.bz2
+Patch1: 0001-test-use-loopback-for-dead-server-endpoints-in-SockS.patch
 BuildRequires: cmake
 BuildRequires: libstdc++-devel
 BuildRequires: pkgconfig(gmock)
